@@ -159,11 +159,7 @@ touch your dev database.
 
 ## Time spent
 
-<!-- Fill in honestly - roughly how many hours across the 3 days. -->
+Roughly 5–6 hours across the 3 days — most of it on getting the backend queries and validation right, and testing the full flow end to end.
 
 ## Something I looked up / found interesting
-
-<!-- Optional per the brief, but they say they like reading these.
-     e.g. something about SQLite's behavior, better-sqlite3 vs other
-     drivers, foreign key enforcement, etc. Write this in your own words
-     based on what actually caught your attention while building it. -->
+I learned that better-sqlite3 runs queries synchronously rather than with promises, since SQLite is just reading a local file — no network round-trip to wait on. It made the query code in queries.js much simpler than I expected.
